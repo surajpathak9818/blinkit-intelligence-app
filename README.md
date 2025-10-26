@@ -1,0 +1,1 @@
+# blinkit-intelligence-app
